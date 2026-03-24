@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Nueva Materia</title>
+</head>
+<body>
+
+<h1>Crear Materia</h1>
+
+<form action="/materias/guardar" method="post">
+  <label>Nombre:</label>
+  <input type="text" name="nombre" required><br><br>
+
+  <label>Créditos:</label>
+  <input type="number" name="creditos" required><br><br>
+
+  <button type="submit">Guardar</button>
+</form>
+
+<a href="/materias">Volver</a>
+
+</body>
+</html>

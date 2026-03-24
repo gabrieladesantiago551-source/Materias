@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Materias</title>
+</head>
+<body>
+
+<h1>Listado de Materias</h1>
+
+<a href="/materias/nueva">Nueva Materia</a>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Créditos</th>
+        <th>Acciones</th>
+    </tr>
+
+    <tr th:each="m : ${materias}">
+        <td th:text="${m.id}"></td>
+        <td th:text="${m.nombre}"></td>
+        <td th:text="${m.creditos}"></td>
+        <td>
+            <a th:href="@{'/materias/editar/' + ${m.id}}">Editar</a>
+            <a th:href="@{'/materias/eliminar/' + ${m.id}}">Eliminar</a>
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>

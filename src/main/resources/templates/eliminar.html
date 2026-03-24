@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Eliminar Materia</title>
+</head>
+<body>
+
+<h1>Confirmar Eliminación</h1>
+
+<p>¿Estás seguro que deseas eliminar la siguiente materia?</p>
+
+<p><strong th:text="${materia.nombre}"></strong></p>
+
+<form th:action="@{'/materias/eliminar/' + ${materia.id}}" method="post">
+  <button type="submit">Sí, eliminar</button>
+</form>
+
+<a href="/materias">Cancelar</a>
+
+</body>
+</html>
